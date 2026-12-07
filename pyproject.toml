@@ -1,0 +1,25 @@
+[project]
+name = "smard-mlda"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "graphviz>=0.21",
+    "ipykernel>=7.4.0",
+    "keras>=3.15.1",
+    "keras-tuner>=1.4.8",
+    "lime>=0.2.0.1",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "numpy>=2.5.3",
+    "optuna>=5.1.0",
+    "pandas>=3.0.6",
+    "pydot>=4.0.1",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "statsmodels>=0.15.0",
+    "tensorboard>=2.21.0",
+    "tensorflow>=2.22.0rc1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2"
+]
