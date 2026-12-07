@@ -1,2 +1,2 @@
 # haw-mlda
-machine-learning and data analytics on a dataset from kaggle.
+machine-learning and data analytics on the SMARD dataset by the "Bundesnetzagentur".
